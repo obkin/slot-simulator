@@ -71,7 +71,7 @@ export function runSimulation(config: SimulationConfig = DEFAULT_SIMULATION_CONF
   console.log(`Bet per line: ${betPerLine} credit(s)`);
   console.log(`Total bet per spin: ${betPerSpin} credits`);
   console.log(`Number of paylines: ${paylineCount}`);
-  console.log('─'.repeat(50));
+  console.log('─'.repeat(5));
   
   const startTime = Date.now();
   
@@ -131,10 +131,10 @@ export function runSimulation(config: SimulationConfig = DEFAULT_SIMULATION_CONF
     totalWinningLines
   };
   
-  console.log('\n─'.repeat(50));
+  console.log('\n─'.repeat(5));
   console.log('SIMULATION COMPLETE!');
   console.log(`Simulation time: ${simulationTime.toFixed(2)} seconds`);
-  console.log('─'.repeat(50));
+  console.log('─'.repeat(5));
   
   return stats;
 }
@@ -142,7 +142,7 @@ export function runSimulation(config: SimulationConfig = DEFAULT_SIMULATION_CONF
 // Function to display simulation statistics in a formatted way
 export function displaySimulationStats(stats: SimulationStats): void {
   console.log('\n📊 SIMULATION RESULTS 📊');
-  console.log('─'.repeat(50));
+  console.log('─'.repeat(5));
   console.log(`Total Spins: ${stats.totalSpins.toLocaleString()}`);
   console.log(`Total Bet: ${stats.totalBet.toLocaleString()} credits`);
   console.log(`Total Win: ${stats.totalWin.toLocaleString()} credits`);
@@ -153,7 +153,7 @@ export function displaySimulationStats(stats: SimulationStats): void {
   console.log(`Average Win per Spin: ${stats.averageWinPerSpin.toFixed(4)} credits`);
   console.log(`Maximum Win: ${stats.maxWin.toLocaleString()} credits`);
   console.log(`Minimum Win: ${stats.minWin.toLocaleString()} credits`);
-  console.log('─'.repeat(50));
+  console.log('─'.repeat(5));
 }
 
 // Function to run a quick test simulation (smaller number of spins)

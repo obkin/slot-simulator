@@ -54,8 +54,8 @@ export const PAYLINES: Payline[] = [
   },
   {
     id: 10,
-    name: 'Line 10 - W Shape',
-    positions: [[0, 0], [1, 1], [2, 0], [3, 1], [4, 0]]
+    name: 'Line 10 - Cross Pattern',
+    positions: [[0, 0], [1, 2], [2, 1], [3, 0], [4, 2]]
   }
 ];
 

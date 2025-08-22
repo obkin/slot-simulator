@@ -1,4 +1,4 @@
-import { Symbol, getRandomSymbolFromReel } from './config/strips';
+import { Symbol, getRandomSymbolFromReel, REEL_STRIPS } from './config/strips';
 
 // Interface for a single spin result
 export interface SpinResult {
@@ -23,11 +23,18 @@ export function generateSpin(): SpinResult {
   
   // Generate 5 reels
   for (let reelIndex = 0; reelIndex < 5; reelIndex++) {
+    const reel = REEL_STRIPS[reelIndex];
+    const reelLength = reel.symbols.length;
+    
+    // Generate ONE random stop position for this reel
+    const stopPosition = Math.floor(Math.random() * reelLength);
+    
     const reelSymbols: Symbol[] = [];
     
-    // Generate 3 symbols for each reel
+    // Take 3 consecutive symbols starting from the stop position
     for (let rowIndex = 0; rowIndex < 3; rowIndex++) {
-      reelSymbols.push(generateRandomSymbol(reelIndex));
+      const symbolIndex = (stopPosition + rowIndex) % reelLength;
+      reelSymbols.push(reel.symbols[symbolIndex]);
     }
     
     grid.push(reelSymbols);

@@ -1,13 +1,13 @@
 import { runSimulation, displaySimulationStats } from './simulator';
 import { generateSpin, displayGrid } from './spin';
 import { evaluateSpin, getWinDetails } from './payout';
-import { getAllPaylines, getPaylineCount } from './config/lines';
+import { getPaylineCount } from './config/lines';
 import { SYMBOLS } from './config/strips';
 
 // Main function to run the slot simulator
 async function main() {
   console.log('🎰 SLOT SIMULATOR 🎰');
-  console.log('─'.repeat(50));
+  console.log('─'.repeat(5));
   
   // Display configuration information
   console.log('Configuration:');
@@ -15,7 +15,7 @@ async function main() {
   console.log(`  Rows: 3`);
   console.log(`  Paylines: ${getPaylineCount()}`);
   console.log(`  Symbols: ${SYMBOLS.join(', ')}`);
-  console.log('─'.repeat(50));
+  console.log('─'.repeat(5));
   
   // Show a sample spin first
   console.log('\n🎲 Sample Spin:');
@@ -28,12 +28,12 @@ async function main() {
     console.log(getWinDetails(sampleWinResult.lineWins));
   }
   
-  console.log('\n─'.repeat(50));
+  console.log('\n─'.repeat(5));
   
   // Run the main simulation
   try {
     const stats = runSimulation({
-      numberOfSpins: 100000, // Back to 100,000 spins for production
+      numberOfSpins: 100000,
       betPerLine: 1,
       showProgress: true,
       showIndividualSpins: false
@@ -44,7 +44,7 @@ async function main() {
     
     // Additional analysis
     console.log('\n📈 ADDITIONAL ANALYSIS 📈');
-    console.log('─'.repeat(50));
+    console.log('─'.repeat(5));
     console.log(`Expected RTP range: 90% - 98%`);
     console.log(`Expected Hit Frequency: 15% - 35%`);
     console.log(`Simulation RTP: ${stats.rtp.toFixed(4)}%`);

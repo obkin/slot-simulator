@@ -50,7 +50,7 @@ The simulator includes 10 different paylines:
 7. **Line 7**: Zigzag pattern 2
 8. **Line 8**: Diagonal up
 9. **Line 9**: Diagonal down
-10. **Line 10**: W-shape pattern
+10. **Line 10**: Cross pattern
 
 ## Installation
 
@@ -77,16 +77,6 @@ The simulator includes 10 different paylines:
 npm start
 ```
 
-### Development Mode (with ts-node)
-```bash
-npm run dev
-```
-
-### Build Only
-```bash
-npm run build
-```
-
 ## Expected Results
 
 - **RTP (Return to Player)**: 90% - 98%
@@ -101,61 +91,3 @@ You can modify the following in the configuration files:
 - **Paylines** (`src/config/lines.ts`): Modify winning line patterns
 - **Paytable** (`src/config/paytable.ts`): Adjust symbol payout values
 - **Simulation** (`src/simulator.ts`): Change number of spins, bet per line
-
-## Extending the Project
-
-The code is designed to be easily extensible for future features:
-
-### Adding New Symbols
-1. Update the `Symbol` type in `strips.ts`
-2. Add symbol to `SYMBOLS` array
-3. Add payout values in `paytable.ts`
-4. Update reel strips if needed
-
-### Adding New Paylines
-1. Add new payline definition in `lines.ts`
-2. The evaluation logic automatically handles new paylines
-
-### Adding Features
-- **Free Spins**: Extend `simulator.ts` with free spin logic
-- **Multipliers**: Modify payout calculations in `payout.ts`
-- **Bonus Games**: Add new evaluation functions
-- **Progressive Jackpots**: Extend statistics tracking
-
-## Technical Details
-
-- **Language**: Pure TypeScript (ES2020)
-- **Module System**: CommonJS
-- **Build Tool**: TypeScript Compiler (tsc)
-- **Runtime**: Node.js
-- **No External Dependencies**: Pure TypeScript implementation
-
-## Performance
-
-- **100,000 spins**: Typically completes in 5-15 seconds
-- **Memory Usage**: Minimal, efficient symbol generation
-- **CPU Usage**: Single-threaded, optimized loops
-
-## Troubleshooting
-
-### Common Issues
-
-1. **TypeScript compilation errors**: Ensure all dependencies are installed
-2. **Performance issues**: Reduce simulation size for testing
-3. **Memory issues**: The simulator is memory-efficient, but very large simulations may need optimization
-
-### Debug Mode
-
-For debugging, you can run a smaller simulation:
-```typescript
-import { runQuickTest } from './simulator';
-const stats = runQuickTest(1000); // 1,000 spins
-```
-
-## License
-
-ISC License
-
-## Contributing
-
-Feel free to submit issues and enhancement requests!
