@@ -68,5 +68,5 @@ npm run start
 
 ## Expected Results
 
-- **RTP (Return to Player)**: ~94.5%
+- **RTP (Return to Player)**: 90 - 98%
 - **Hit Frequency**: 15% - 35%
