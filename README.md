@@ -29,14 +29,14 @@ src/
 
 | Symbol | 3 Symbols | 4 Symbols | 5 Symbols |
 |--------|-----------|-----------|-----------|
-| WILD   | 100x      | 500x      | 1000x     |
-| SCATTER| 25x       | 100x      | 500x      |
-| HIGH1  | 20x       | 100x      | 250x      |
-| HIGH2  | 15x       | 75x       | 200x      |
-| HIGH3  | 10x       | 50x       | 150x      |
-| LOW1   | 8x        | 40x       | 100x      |
-| LOW2   | 6x        | 30x       | 75x       |
-| LOW3   | 4x        | 20x       | 50x       |
+| WILD   | 150x      | 750x      | 1500x     |
+| SCATTER| 40x       | 150x      | 750x      |
+| HIGH1  | 30x       | 150x      | 400x      |
+| HIGH2  | 25x       | 125x      | 350x      |
+| HIGH3  | 20x       | 100x      | 300x      |
+| LOW1   | 15x       | 75x       | 200x      |
+| LOW2   | 12x       | 60x       | 150x      |
+| LOW3   | 10x       | 50x       | 125x      |
 
 ## Paylines
 
