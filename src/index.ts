@@ -33,7 +33,7 @@ async function main() {
   // Run the main simulation
   try {
     const stats = runSimulation({
-      numberOfSpins: 10000, // Changed from 100000 for quick testing
+      numberOfSpins: 100000, // Back to 100,000 spins for production
       betPerLine: 1,
       showProgress: true,
       showIndividualSpins: false
