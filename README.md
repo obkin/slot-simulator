@@ -4,12 +4,18 @@ A simple 5×3 slot machine simulator with line-based payouts, implemented in pur
 
 ## Features
 
-- **5×3 Slot Grid**: 5 reels with 3 rows each
-- **10 Paylines**: Various winning line patterns (straight, V-shape, zigzag, etc.)
-- **8 Symbols**: WILD, SCATTER, HIGH1-3, LOW1-3 with different payout values
-- **Line-based Payouts**: Left-to-right evaluation with minimum 3 identical symbols
-- **Statistics**: RTP calculation and hit frequency analysis
-- **100,000 Spin Simulation**: Comprehensive statistical analysis
+- **5×3 Slot Grid**: 5 reels with 3 rows each.
+- **10 Paylines**: Straight, diagonal, V-shape, and zigzag patterns.
+- **8 Symbols**:  
+  - **WILD** – substitutes for all except SCATTER.  
+  - **SCATTER** – pays anywhere on the grid.  
+  - **HIGH1–3** – high-paying symbols.  
+  - **LOW1–3** – low-paying symbols.
+- **Line-based Payouts**: Left-to-right evaluation, minimum 3 identical symbols.  
+- **Scatter Payouts**: Paid regardless of paylines.  
+- **Statistics Engine**: RTP (Return to Player), hit frequency, and symbol distribution.  
+- **100,000 Spin Simulation**: Run large samples for reliable results.
+- **Stop model:** one stop per reel; visible window = (stop + 0..2) % stripLength (one-stop-per-reel).
 
 ## Project Structure
 
@@ -52,42 +58,15 @@ The simulator includes 10 different paylines:
 9. **Line 9**: Diagonal down
 10. **Line 10**: Cross pattern
 
-## Installation
+## Installation & Run
 
-1. **Clone the repository**:
-   ```bash
-   git clone <repository-url>
-   cd slot-simulator
-   ```
-
-2. **Install dependencies**:
-   ```bash
-   npm install
-   ```
-
-3. **Build the project**:
-   ```bash
-   npm run build
-   ```
-
-## Usage
-
-### Run the Full Simulation (100,000 spins)
 ```bash
-npm start
+npm install
+npm run build
+npm run start
 ```
 
 ## Expected Results
 
-- **RTP (Return to Player)**: 90% - 98%
+- **RTP (Return to Player)**: ~94.5%
 - **Hit Frequency**: 15% - 35%
-- **Simulation Time**: ~5-15 seconds (depending on hardware)
-
-## Configuration
-
-You can modify the following in the configuration files:
-
-- **Reel Strips** (`src/config/strips.ts`): Change symbol distribution on reels
-- **Paylines** (`src/config/lines.ts`): Modify winning line patterns
-- **Paytable** (`src/config/paytable.ts`): Adjust symbol payout values
-- **Simulation** (`src/simulator.ts`): Change number of spins, bet per line
